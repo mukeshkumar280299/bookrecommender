@@ -15,4 +15,5 @@ public class BookData {
     private String author;
     private String book_type;
     private String description;
+    private String imageUrl;
 }

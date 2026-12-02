@@ -37,7 +37,7 @@ public class BookRecommenderService {
 
         for (BookData bookData : listBookData) {
             float[] vectors = embeddingModel.embed(bookData.getDescription());
-            Book vectorizedBook = new Book(bookData.getId(), bookData.getTitle(), bookData.getAuthor(), bookData.getBook_type(), bookData.getDescription(), vectors);
+            Book vectorizedBook = new Book(bookData.getId(), bookData.getTitle(), bookData.getAuthor(), bookData.getBook_type(), bookData.getDescription(), bookData.getImageUrl(), vectors);
             bookList.add(vectorizedBook);
         }
 
@@ -52,7 +52,7 @@ public class BookRecommenderService {
         for (Book book : bookList) {
             double similarity = cosineSimilarity(queryVector, book.getVector());
 
-            BookMatch bookMatch = new BookMatch(book.getId(), book.getTitle(), book.getAuthor(), book.getBookType(), book.getDescription(), similarity);
+            BookMatch bookMatch = new BookMatch(book.getId(), book.getTitle(), book.getAuthor(), book.getBookType(), book.getDescription(), book.getImageUrl(), similarity);
 
             bookMatchesList.add(bookMatch);
         }

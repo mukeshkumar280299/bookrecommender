@@ -4,419 +4,887 @@
     "title": "Dune",
     "author": "Frank Herbert",
     "book_type": "Science Fiction Novel",
-    "description": "Dune is a science fiction novel by Frank Herbert. Set on the desert planet Arrakis, it follows young Paul Atreides as his noble family takes control of the only source of the valuable spice melange. A epic story of politics, religion, ecology, betrayal and survival, it is ideal for readers who love space opera, world-building and complex power struggles."
+    "description": "Dune is a science fiction novel by Frank Herbert. Set on the desert planet Arrakis, it follows young Paul Atreides as his noble family takes control of the only source of the valuable spice melange. A epic story of politics, religion, ecology, betrayal and survival, it is ideal for readers who love space opera, world-building and complex power struggles.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/15287384-L.jpg"
   },
   {
     "id": 2,
     "title": "Neuromancer",
     "author": "William Gibson",
     "book_type": "Cyberpunk Science Fiction Novel",
-    "description": "Neuromancer is a cyberpunk science fiction novel by William Gibson. A washed-up hacker is hired for one last job that pulls him into cyberspace, artificial intelligence and corporate intrigue. A gritty, fast-paced tale of technology and crime, it suits readers interested in hacking, dystopian futures and AI."
+    "description": "Neuromancer is a cyberpunk science fiction novel by William Gibson. A washed-up hacker is hired for one last job that pulls him into cyberspace, artificial intelligence and corporate intrigue. A gritty, fast-paced tale of technology and crime, it suits readers interested in hacking, dystopian futures and AI.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/10528738-L.jpg"
   },
   {
     "id": 3,
     "title": "The Left Hand of Darkness",
     "author": "Ursula K. Le Guin",
     "book_type": "Science Fiction Novel",
-    "description": "The Left Hand of Darkness is a thoughtful science fiction novel by Ursula K. Le Guin. An envoy visits the icy planet Gethen, whose inhabitants have no fixed gender, and must navigate politics, trust and friendship. It explores gender, culture and loyalty, perfect for readers who enjoy philosophical, character-driven speculative fiction."
+    "description": "The Left Hand of Darkness is a thoughtful science fiction novel by Ursula K. Le Guin. An envoy visits the icy planet Gethen, whose inhabitants have no fixed gender, and must navigate politics, trust and friendship. It explores gender, culture and loyalty, perfect for readers who enjoy philosophical, character-driven speculative fiction.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/15169835-L.jpg"
   },
   {
     "id": 4,
     "title": "The Hobbit",
     "author": "J.R.R. Tolkien",
     "book_type": "Fantasy Adventure Novel",
-    "description": "The Hobbit is a fantasy adventure novel by J.R.R. Tolkien. Bilbo Baggins, a comfort-loving hobbit, joins a company of dwarves to reclaim treasure guarded by the dragon Smaug. A charming quest filled with dragons, magic and courage, it is great for readers who like classic high fantasy and journeys."
+    "description": "The Hobbit is a fantasy adventure novel by J.R.R. Tolkien. Bilbo Baggins, a comfort-loving hobbit, joins a company of dwarves to reclaim treasure guarded by the dragon Smaug. A charming quest filled with dragons, magic and courage, it is great for readers who like classic high fantasy and journeys.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/11065702-L.jpg"
   },
   {
     "id": 5,
     "title": "A Game of Thrones",
     "author": "George R.R. Martin",
     "book_type": "Epic Fantasy Novel",
-    "description": "A Game of Thrones is an epic fantasy novel by George R.R. Martin. Noble houses fight for the Iron Throne in the Seven Kingdoms while an ancient threat gathers in the north. Full of political intrigue, war, shocking betrayals and morally gray characters, it appeals to fans of dark, mature fantasy."
+    "description": "A Game of Thrones is an epic fantasy novel by George R.R. Martin. Noble houses fight for the Iron Throne in the Seven Kingdoms while an ancient threat gathers in the north. Full of political intrigue, war, shocking betrayals and morally gray characters, it appeals to fans of dark, mature fantasy.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/15119816-L.jpg"
   },
   {
     "id": 6,
     "title": "The Name of the Wind",
     "author": "Patrick Rothfuss",
     "book_type": "Fantasy Novel",
-    "description": "The Name of the Wind is a fantasy novel by Patrick Rothfuss. Kvothe, a legendary magician turned innkeeper, recounts his life as a gifted orphan who attends a university of magic. A lyrical coming-of-age story about music, magic, loss and legend, it suits readers who enjoy rich storytelling and magic systems."
+    "description": "The Name of the Wind is a fantasy novel by Patrick Rothfuss. Kvothe, a legendary magician turned innkeeper, recounts his life as a gifted orphan who attends a university of magic. A lyrical coming-of-age story about music, magic, loss and legend, it suits readers who enjoy rich storytelling and magic systems.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/11480483-L.jpg"
   },
   {
     "id": 7,
     "title": "Pride and Prejudice",
     "author": "Jane Austen",
     "book_type": "Classic Romance Novel",
-    "description": "Pride and Prejudice is a classic romance novel by Jane Austen. Elizabeth Bennet and the proud Mr. Darcy overcome misunderstandings, class barriers and first impressions in Regency England. Witty, satirical and romantic, it is perfect for readers who love enemies-to-lovers stories and social commentary."
+    "description": "Pride and Prejudice is a classic romance novel by Jane Austen. Elizabeth Bennet and the proud Mr. Darcy overcome misunderstandings, class barriers and first impressions in Regency England. Witty, satirical and romantic, it is perfect for readers who love enemies-to-lovers stories and social commentary.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/8310870-L.jpg"
   },
   {
     "id": 8,
     "title": "Me Before You",
     "author": "Jojo Moyes",
     "book_type": "Contemporary Romance Novel",
-    "description": "Me Before You is a contemporary romance novel by Jojo Moyes. Lou Clark takes a job caring for Will Traynor, a wealthy man paralysed in an accident, and their bond changes both their lives. An emotional, heartbreaking story about love, disability and choice, ideal for readers who want a tearjerker."
+    "description": "Me Before You is a contemporary romance novel by Jojo Moyes. Lou Clark takes a job caring for Will Traynor, a wealthy man paralysed in an accident, and their bond changes both their lives. An emotional, heartbreaking story about love, disability and choice, ideal for readers who want a tearjerker.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/14852665-L.jpg"
   },
   {
     "id": 9,
     "title": "The Girl with the Dragon Tattoo",
     "author": "Stieg Larsson",
     "book_type": "Crime Thriller Novel",
-    "description": "The Girl with the Dragon Tattoo is a crime thriller novel by Stieg Larsson. A disgraced journalist and a brilliant hacker, Lisbeth Salander, investigate a decades-old disappearance in a wealthy Swedish family. Dark, suspenseful and full of secrets, it suits fans of Nordic noir and mystery."
+    "description": "The Girl with the Dragon Tattoo is a crime thriller novel by Stieg Larsson. A disgraced journalist and a brilliant hacker, Lisbeth Salander, investigate a decades-old disappearance in a wealthy Swedish family. Dark, suspenseful and full of secrets, it suits fans of Nordic noir and mystery.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/8373683-L.jpg"
   },
   {
     "id": 10,
     "title": "Gone Girl",
     "author": "Gillian Flynn",
     "book_type": "Psychological Thriller Novel",
-    "description": "Gone Girl is a psychological thriller novel by Gillian Flynn. When Amy Dunne vanishes on her fifth wedding anniversary, her husband Nick becomes the prime suspect. Twisty, dark and full of unreliable narrators, it is great for readers who love marriage mysteries and shocking twists."
+    "description": "Gone Girl is a psychological thriller novel by Gillian Flynn. When Amy Dunne vanishes on her fifth wedding anniversary, her husband Nick becomes the prime suspect. Twisty, dark and full of unreliable narrators, it is great for readers who love marriage mysteries and shocking twists.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/15266431-L.jpg"
   },
   {
     "id": 11,
     "title": "Murder on the Orient Express",
     "author": "Agatha Christie",
     "book_type": "Classic Detective Mystery Novel",
-    "description": "Murder on the Orient Express is a classic detective mystery novel by Agatha Christie. Detective Hercule Poirot investigates a murder aboard a snowbound luxury train where every passenger has a secret. A clever whodunit, perfect for readers who enjoy puzzles and golden age detective fiction."
+    "description": "Murder on the Orient Express is a classic detective mystery novel by Agatha Christie. Detective Hercule Poirot investigates a murder aboard a snowbound luxury train where every passenger has a secret. A clever whodunit, perfect for readers who enjoy puzzles and golden age detective fiction.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/13699513-L.jpg"
   },
   {
     "id": 12,
     "title": "Sapiens: A Brief History of Humankind",
     "author": "Yuval Noah Harari",
     "book_type": "Non-Fiction History Book",
-    "description": "Sapiens is a non-fiction history book by Yuval Noah Harari. It traces the story of Homo sapiens from the Stone Age through the cognitive, agricultural and scientific revolutions. Thought-provoking and accessible, it appeals to readers curious about anthropology, human society, religion and economics."
+    "description": "Sapiens is a non-fiction history book by Yuval Noah Harari. It traces the story of Homo sapiens from the Stone Age through the cognitive, agricultural and scientific revolutions. Thought-provoking and accessible, it appeals to readers curious about anthropology, human society, religion and economics.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/15253569-L.jpg"
   },
   {
     "id": 13,
     "title": "Atomic Habits",
     "author": "James Clear",
     "book_type": "Non-Fiction Self-Help Book",
-    "description": "Atomic Habits is a non-fiction self-help book by James Clear. It explains how small daily changes compound into remarkable results and offers practical strategies to build good habits and break bad ones. Ideal for readers seeking productivity, personal growth and behavior change."
+    "description": "Atomic Habits is a non-fiction self-help book by James Clear. It explains how small daily changes compound into remarkable results and offers practical strategies to build good habits and break bad ones. Ideal for readers seeking productivity, personal growth and behavior change.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/12886417-L.jpg"
   },
   {
     "id": 14,
     "title": "Thinking, Fast and Slow",
     "author": "Daniel Kahneman",
     "book_type": "Non-Fiction Psychology Book",
-    "description": "Thinking, Fast and Slow is a non-fiction psychology book by Daniel Kahneman. It describes two systems of thought, one fast and intuitive, the other slow and deliberate, and reveals cognitive biases that affect decisions. Great for readers interested in behavioral economics, decision making and the human mind."
+    "description": "Thinking, Fast and Slow is a non-fiction psychology book by Daniel Kahneman. It describes two systems of thought, one fast and intuitive, the other slow and deliberate, and reveals cognitive biases that affect decisions. Great for readers interested in behavioral economics, decision making and the human mind.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/10159179-L.jpg"
   },
   {
     "id": 15,
     "title": "A Brief History of Time",
     "author": "Stephen Hawking",
     "book_type": "Non-Fiction Popular Science Book",
-    "description": "A Brief History of Time is a non-fiction popular science book by Stephen Hawking. It explains black holes, the Big Bang, relativity and the nature of time for general readers. Suited to anyone fascinated by cosmology, physics and the origin of the universe."
+    "description": "A Brief History of Time is a non-fiction popular science book by Stephen Hawking. It explains black holes, the Big Bang, relativity and the nature of time for general readers. Suited to anyone fascinated by cosmology, physics and the origin of the universe.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/14829099-L.jpg"
   },
   {
     "id": 16,
     "title": "The Selfish Gene",
     "author": "Richard Dawkins",
     "book_type": "Non-Fiction Popular Science Book",
-    "description": "The Selfish Gene is a non-fiction popular science book by Richard Dawkins. It presents evolution from the gene's point of view and introduces the concept of the meme. Perfect for readers interested in biology, evolution, genetics and animal behavior."
+    "description": "The Selfish Gene is a non-fiction popular science book by Richard Dawkins. It presents evolution from the gene's point of view and introduces the concept of the meme. Perfect for readers interested in biology, evolution, genetics and animal behavior.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/7891217-L.jpg"
   },
   {
     "id": 17,
     "title": "Educated",
     "author": "Tara Westover",
     "book_type": "Memoir",
-    "description": "Educated is a memoir by Tara Westover. Raised by survivalist parents in rural Idaho without formal schooling, she teaches herself enough to attend university and eventually earns a PhD. An inspiring, moving story of family, resilience and the power of education, loved by readers of true-life stories."
+    "description": "Educated is a memoir by Tara Westover. Raised by survivalist parents in rural Idaho without formal schooling, she teaches herself enough to attend university and eventually earns a PhD. An inspiring, moving story of family, resilience and the power of education, loved by readers of true-life stories.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/8496608-L.jpg"
   },
   {
     "id": 18,
     "title": "The Diary of a Young Girl",
     "author": "Anne Frank",
     "book_type": "Diary / Historical Memoir",
-    "description": "The Diary of a Young Girl is a historical diary by Anne Frank. It records two years in hiding in Amsterdam during the Nazi occupation of World War II, with honest reflections on fear, hope and growing up. A powerful book for readers interested in World War II history and personal narratives."
+    "description": "The Diary of a Young Girl is a historical diary by Anne Frank. It records two years in hiding in Amsterdam during the Nazi occupation of World War II, with honest reflections on fear, hope and growing up. A powerful book for readers interested in World War II history and personal narratives.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/8581374-L.jpg"
   },
   {
     "id": 19,
     "title": "1984",
     "author": "George Orwell",
     "book_type": "Dystopian Novel",
-    "description": "1984 is a dystopian novel by George Orwell. Winston Smith rebels against a totalitarian regime of constant surveillance, propaganda and Big Brother. A chilling classic about freedom, truth and authoritarian power, it is ideal for readers who like political fiction and cautionary tales."
+    "description": "1984 is a dystopian novel by George Orwell. Winston Smith rebels against a totalitarian regime of constant surveillance, propaganda and Big Brother. A chilling classic about freedom, truth and authoritarian power, it is ideal for readers who like political fiction and cautionary tales.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/8579186-L.jpg"
   },
   {
     "id": 20,
     "title": "The Hunger Games",
     "author": "Suzanne Collins",
     "book_type": "Young Adult Dystopian Novel",
-    "description": "The Hunger Games is a young adult dystopian novel by Suzanne Collins. Katniss Everdeen volunteers to take her sister's place in a televised fight to the death in the nation of Panem. Fast-paced, with themes of survival, inequality and rebellion, it suits teen and adult readers who love action and strong heroines."
+    "description": "The Hunger Games is a young adult dystopian novel by Suzanne Collins. Katniss Everdeen volunteers to take her sister's place in a televised fight to the death in the nation of Panem. Fast-paced, with themes of survival, inequality and rebellion, it suits teen and adult readers who love action and strong heroines.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/13401476-L.jpg"
   },
   {
     "id": 21,
     "title": "Harry Potter and the Philosopher's Stone",
     "author": "J.K. Rowling",
     "book_type": "Children's Fantasy Novel",
-    "description": "Harry Potter and the Philosopher's Stone is a children's fantasy novel by J.K. Rowling. Orphan Harry discovers he is a wizard and starts at Hogwarts School of Witchcraft and Wizardry, where he makes friends and uncovers a dark secret. A magical story of friendship, bravery and mystery for young readers and families."
+    "description": "Harry Potter and the Philosopher's Stone is a children's fantasy novel by J.K. Rowling. Orphan Harry discovers he is a wizard and starts at Hogwarts School of Witchcraft and Wizardry, where he makes friends and uncovers a dark secret. A magical story of friendship, bravery and mystery for young readers and families.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/10580336-L.jpg"
   },
   {
     "id": 22,
     "title": "The Alchemist",
     "author": "Paulo Coelho",
     "book_type": "Philosophical Fiction Novel",
-    "description": "The Alchemist is a philosophical fiction novel by Paulo Coelho. Santiago, an Andalusian shepherd boy, travels toward the Egyptian pyramids in search of treasure and learns to follow his dreams. A short, inspirational fable about destiny and purpose, good for readers who enjoy spiritual and uplifting stories."
+    "description": "The Alchemist is a philosophical fiction novel by Paulo Coelho. Santiago, an Andalusian shepherd boy, travels toward the Egyptian pyramids in search of treasure and learns to follow his dreams. A short, inspirational fable about destiny and purpose, good for readers who enjoy spiritual and uplifting stories.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/37519-L.jpg"
   },
   {
     "id": 23,
     "title": "To Kill a Mockingbird",
     "author": "Harper Lee",
     "book_type": "Classic Literary Fiction Novel",
-    "description": "To Kill a Mockingbird is a classic literary fiction novel by Harper Lee. Through the eyes of young Scout Finch in the American South, it follows her father Atticus, a lawyer defending a Black man falsely accused of a crime. A moving story about racism, justice and compassion for readers of classic literature."
+    "description": "To Kill a Mockingbird is a classic literary fiction novel by Harper Lee. Through the eyes of young Scout Finch in the American South, it follows her father Atticus, a lawyer defending a Black man falsely accused of a crime. A moving story about racism, justice and compassion for readers of classic literature.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/15153357-L.jpg"
   },
   {
     "id": 24,
     "title": "The Great Gatsby",
     "author": "F. Scott Fitzgerald",
     "book_type": "Classic Literary Fiction Novel",
-    "description": "The Great Gatsby is a classic literary fiction novel by F. Scott Fitzgerald. Narrator Nick Carraway watches his mysterious millionaire neighbor Jay Gatsby chase lost love in the glittering Jazz Age. A short, elegant critique of wealth and the American Dream, ideal for readers of tragic romance and social satire."
+    "description": "The Great Gatsby is a classic literary fiction novel by F. Scott Fitzgerald. Narrator Nick Carraway watches his mysterious millionaire neighbor Jay Gatsby chase lost love in the glittering Jazz Age. A short, elegant critique of wealth and the American Dream, ideal for readers of tragic romance and social satire.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/8160149-L.jpg"
   },
   {
     "id": 25,
     "title": "The Martian",
     "author": "Andy Weir",
     "book_type": "Hard Science Fiction Novel",
-    "description": "The Martian is a hard science fiction novel by Andy Weir. Astronaut Mark Watney is stranded alone on Mars and must use engineering, botany and humor to survive until rescue. A gripping, funny story of problem-solving, perfect for readers who love realistic science and survival adventures."
+    "description": "The Martian is a hard science fiction novel by Andy Weir. Astronaut Mark Watney is stranded alone on Mars and must use engineering, botany and humor to survive until rescue. A gripping, funny story of problem-solving, perfect for readers who love realistic science and survival adventures.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/8069657-L.jpg"
   },
   {
     "id": 26,
     "title": "Clean Code",
     "author": "Robert C. Martin",
     "book_type": "Non-Fiction Programming Book",
-    "description": "Clean Code is a non-fiction programming book by Robert C. Martin. It teaches how to write readable, maintainable software through naming, functions, refactoring and testing practices. Essential for software developers and engineers who want to improve code quality and craftsmanship."
+    "description": "Clean Code is a non-fiction programming book by Robert C. Martin. It teaches how to write readable, maintainable software through naming, functions, refactoring and testing practices. Essential for software developers and engineers who want to improve code quality and craftsmanship.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/5547794-L.jpg"
   },
   {
     "id": 27,
     "title": "The Lean Startup",
     "author": "Eric Ries",
     "book_type": "Non-Fiction Business Book",
-    "description": "The Lean Startup is a non-fiction business book by Eric Ries. It introduces build-measure-learn cycles, minimum viable products and validated learning to help entrepreneurs launch products with less waste. Useful for founders, product managers and anyone interested in startups and innovation."
+    "description": "The Lean Startup is a non-fiction business book by Eric Ries. It introduces build-measure-learn cycles, minimum viable products and validated learning to help entrepreneurs launch products with less waste. Useful for founders, product managers and anyone interested in startups and innovation.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/7104760-L.jpg"
   },
   {
     "id": 28,
     "title": "Rich Dad Poor Dad",
     "author": "Robert T. Kiyosaki",
     "book_type": "Non-Fiction Personal Finance Book",
-    "description": "Rich Dad Poor Dad is a non-fiction personal finance book by Robert T. Kiyosaki. Contrasting the money lessons of two father figures, it argues for financial literacy, building assets and investing. Suitable for beginners curious about wealth, investing and financial independence."
+    "description": "Rich Dad Poor Dad is a non-fiction personal finance book by Robert T. Kiyosaki. Contrasting the money lessons of two father figures, it argues for financial literacy, building assets and investing. Suitable for beginners curious about wealth, investing and financial independence.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/15163992-L.jpg"
   },
   {
     "id": 29,
     "title": "Maus",
     "author": "Art Spiegelman",
     "book_type": "Graphic Novel / Historical Memoir",
-    "description": "Maus is a graphic novel memoir by Art Spiegelman. It depicts his father's Holocaust survival story, with Jews drawn as mice and Nazis as cats, alongside the strained father-son relationship. A powerful, innovative book for readers of comics, history and family memoir."
+    "description": "Maus is a graphic novel memoir by Art Spiegelman. It depicts his father's Holocaust survival story, with Jews drawn as mice and Nazis as cats, alongside the strained father-son relationship. A powerful, innovative book for readers of comics, history and family memoir.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/417357-L.jpg"
   },
   {
     "id": 30,
     "title": "Watchmen",
     "author": "Alan Moore and Dave Gibbons",
     "book_type": "Superhero Graphic Novel",
-    "description": "Watchmen is a superhero graphic novel by Alan Moore and Dave Gibbons. In an alternate Cold War America, retired masked vigilantes investigate a murder that exposes a larger conspiracy. A dark, complex deconstruction of the superhero genre for readers who like mature comics and morally ambiguous stories."
+    "description": "Watchmen is a superhero graphic novel by Alan Moore and Dave Gibbons. In an alternate Cold War America, retired masked vigilantes investigate a murder that exposes a larger conspiracy. A dark, complex deconstruction of the superhero genre for readers who like mature comics and morally ambiguous stories.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/12496742-L.jpg"
   },
   {
     "id": 31,
     "title": "The God of Small Things",
     "author": "Arundhati Roy",
     "book_type": "Literary Fiction Novel",
-    "description": "The God of Small Things is a literary fiction novel by Indian writer Arundhati Roy. Set in Kerala, it follows the twins Rahel and Estha and a forbidden love that shatters their family. Lyrical and heartbreaking, it explores caste, class, childhood and family secrets, ideal for readers who love poetic prose and Booker Prize winners."
+    "description": "The God of Small Things is a literary fiction novel by Indian writer Arundhati Roy. Set in Kerala, it follows the twins Rahel and Estha and a forbidden love that shatters their family. Lyrical and heartbreaking, it explores caste, class, childhood and family secrets, ideal for readers who love poetic prose and Booker Prize winners.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/8595669-L.jpg"
   },
   {
     "id": 32,
     "title": "Midnight's Children",
     "author": "Salman Rushdie",
     "book_type": "Magical Realism Novel",
-    "description": "Midnight's Children is a magical realism novel by Salman Rushdie, born in Mumbai. Saleem Sinai is born at the moment of India's independence and is telepathically linked to other children born that hour. It blends history, politics and fantasy, perfect for readers interested in Indian independence, Partition and inventive storytelling."
+    "description": "Midnight's Children is a magical realism novel by Salman Rushdie, born in Mumbai. Saleem Sinai is born at the moment of India's independence and is telepathically linked to other children born that hour. It blends history, politics and fantasy, perfect for readers interested in Indian independence, Partition and inventive storytelling.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/8346713-L.jpg"
   },
   {
     "id": 33,
     "title": "A Suitable Boy",
     "author": "Vikram Seth",
     "book_type": "Historical Family Saga Novel",
-    "description": "A Suitable Boy is a long historical family saga novel by Indian author Vikram Seth. Set in 1950s post-independence India, it follows Mrs. Rupa Mehra's search for a suitable husband for her daughter Lata amid politics, religion and family drama. A sweeping, richly detailed story for readers who enjoy big, immersive novels."
+    "description": "A Suitable Boy is a long historical family saga novel by Indian author Vikram Seth. Set in 1950s post-independence India, it follows Mrs. Rupa Mehra's search for a suitable husband for her daughter Lata amid politics, religion and family drama. A sweeping, richly detailed story for readers who enjoy big, immersive novels.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/6803669-L.jpg"
   },
   {
     "id": 34,
     "title": "The White Tiger",
     "author": "Aravind Adiga",
     "book_type": "Satirical Fiction Novel",
-    "description": "The White Tiger is a dark satirical novel by Indian writer Aravind Adiga. Balram Halwai, a village boy turned driver, tells his rise from poverty to entrepreneur through letters to a Chinese premier. A sharp, funny look at inequality, corruption and ambition in modern India, suited to fans of social satire and crime-tinged stories."
+    "description": "The White Tiger is a dark satirical novel by Indian writer Aravind Adiga. Balram Halwai, a village boy turned driver, tells his rise from poverty to entrepreneur through letters to a Chinese premier. A sharp, funny look at inequality, corruption and ambition in modern India, suited to fans of social satire and crime-tinged stories.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/2787359-L.jpg"
   },
   {
     "id": 35,
     "title": "Interpreter of Maladies",
     "author": "Jhumpa Lahiri",
     "book_type": "Short Story Collection",
-    "description": "Interpreter of Maladies is a Pulitzer Prize-winning short story collection by Indian-American writer Jhumpa Lahiri. Its nine stories follow Indian and Indian-American characters dealing with migration, marriage, loss and belonging. Quiet, precise and emotional, it is great for readers who love short fiction about the immigrant experience."
+    "description": "Interpreter of Maladies is a Pulitzer Prize-winning short story collection by Indian-American writer Jhumpa Lahiri. Its nine stories follow Indian and Indian-American characters dealing with migration, marriage, loss and belonging. Quiet, precise and emotional, it is great for readers who love short fiction about the immigrant experience.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/393245-L.jpg"
   },
   {
     "id": 36,
     "title": "Train to Pakistan",
     "author": "Khushwant Singh",
     "book_type": "Historical Fiction Novel",
-    "description": "Train to Pakistan is a historical fiction novel by Indian writer Khushwant Singh. In the summer of 1947, the peaceful border village of Mano Majra is torn apart by Partition violence as trains arrive full of the dead. A stark, powerful story about communal conflict, love and courage, for readers of Partition literature."
+    "description": "Train to Pakistan is a historical fiction novel by Indian writer Khushwant Singh. In the summer of 1947, the peaceful border village of Mano Majra is torn apart by Partition violence as trains arrive full of the dead. A stark, powerful story about communal conflict, love and courage, for readers of Partition literature.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/568646-L.jpg"
   },
   {
     "id": 37,
     "title": "Godan",
     "author": "Munshi Premchand",
     "book_type": "Classic Hindi Novel",
-    "description": "Godan is a classic Hindi novel by Indian writer Munshi Premchand. It tells the tragic story of Hori, a poor peasant who dreams of owning a cow while exploited by landlords and moneylenders. A landmark of Indian realism about rural poverty, debt and dignity, ideal for readers of classic Indian literature."
+    "description": "Godan is a classic Hindi novel by Indian writer Munshi Premchand. It tells the tragic story of Hori, a poor peasant who dreams of owning a cow while exploited by landlords and moneylenders. A landmark of Indian realism about rural poverty, debt and dignity, ideal for readers of classic Indian literature.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/4889493-L.jpg"
   },
   {
     "id": 38,
     "title": "Gitanjali",
     "author": "Rabindranath Tagore",
     "book_type": "Poetry Collection",
-    "description": "Gitanjali is a poetry collection by Indian Nobel laureate Rabindranath Tagore. These devotional, spiritual poems explore love, nature, death and the relationship between humans and the divine. Gentle and meditative, it suits readers of philosophical poetry and Bengali literature."
+    "description": "Gitanjali is a poetry collection by Indian Nobel laureate Rabindranath Tagore. These devotional, spiritual poems explore love, nature, death and the relationship between humans and the divine. Gentle and meditative, it suits readers of philosophical poetry and Bengali literature.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/12621831-L.jpg"
   },
   {
     "id": 39,
     "title": "The Home and the World",
     "author": "Rabindranath Tagore",
     "book_type": "Classic Bengali Novel",
-    "description": "The Home and the World is a classic novel by Indian writer Rabindranath Tagore. Set during the Swadeshi movement in Bengal, it follows Bimala, her idealistic husband Nikhil and the charismatic nationalist Sandip in a love triangle that mirrors political conflict. A thoughtful story about nationalism, freedom and marriage."
+    "description": "The Home and the World is a classic novel by Indian writer Rabindranath Tagore. Set during the Swadeshi movement in Bengal, it follows Bimala, her idealistic husband Nikhil and the charismatic nationalist Sandip in a love triangle that mirrors political conflict. A thoughtful story about nationalism, freedom and marriage.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/97170-L.jpg"
   },
   {
     "id": 40,
     "title": "Malgudi Days",
     "author": "R.K. Narayan",
     "book_type": "Short Story Collection",
-    "description": "Malgudi Days is a short story collection by Indian writer R.K. Narayan. Set in the fictional South Indian town of Malgudi, its warm, humorous stories portray everyday people, children and small-town life. Gentle and nostalgic, it is perfect for readers who enjoy simple, charming tales of Indian village and town life."
+    "description": "Malgudi Days is a short story collection by Indian writer R.K. Narayan. Set in the fictional South Indian town of Malgudi, its warm, humorous stories portray everyday people, children and small-town life. Gentle and nostalgic, it is perfect for readers who enjoy simple, charming tales of Indian village and town life.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/97537-L.jpg"
   },
   {
     "id": 41,
     "title": "The Guide",
     "author": "R.K. Narayan",
     "book_type": "Classic Literary Fiction Novel",
-    "description": "The Guide is a classic literary fiction novel by Indian writer R.K. Narayan. Raju, a charming tourist guide in Malgudi, falls into scandal and prison and is later mistaken for a holy man. A wry, moving story about identity, faith and redemption for readers who like gentle irony."
+    "description": "The Guide is a classic literary fiction novel by Indian writer R.K. Narayan. Raju, a charming tourist guide in Malgudi, falls into scandal and prison and is later mistaken for a holy man. A wry, moving story about identity, faith and redemption for readers who like gentle irony.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/11702143-L.jpg"
   },
   {
     "id": 42,
     "title": "Wings of Fire",
     "author": "A.P.J. Abdul Kalam",
     "book_type": "Autobiography",
-    "description": "Wings of Fire is an autobiography by Indian scientist and former president A.P.J. Abdul Kalam. It follows his journey from a modest family in Rameswaram to leading India's space and missile programs. Inspiring and humble, it is ideal for students and readers interested in science, leadership and perseverance."
+    "description": "Wings of Fire is an autobiography by Indian scientist and former president A.P.J. Abdul Kalam. It follows his journey from a modest family in Rameswaram to leading India's space and missile programs. Inspiring and humble, it is ideal for students and readers interested in science, leadership and perseverance.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/15121969-L.jpg"
   },
   {
     "id": 43,
     "title": "The Discovery of India",
     "author": "Jawaharlal Nehru",
     "book_type": "Non-Fiction History Book",
-    "description": "The Discovery of India is a non-fiction history and philosophy book by Jawaharlal Nehru, written during his imprisonment in the 1940s. It surveys Indian civilization, culture, religion and history from ancient times to the freedom struggle. Suitable for readers interested in Indian history and the ideas behind the independence movement."
+    "description": "The Discovery of India is a non-fiction history and philosophy book by Jawaharlal Nehru, written during his imprisonment in the 1940s. It surveys Indian civilization, culture, religion and history from ancient times to the freedom struggle. Suitable for readers interested in Indian history and the ideas behind the independence movement.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/15246149-L.jpg"
   },
   {
     "id": 44,
     "title": "The Story of My Experiments with Truth",
     "author": "M.K. Gandhi",
     "book_type": "Autobiography",
-    "description": "The Story of My Experiments with Truth is an autobiography by Mahatma Gandhi. He candidly recounts his life, mistakes, spiritual searching and the development of nonviolence and satyagraha. A foundational book for readers interested in Gandhi, ethics, self-discipline and India's freedom movement."
+    "description": "The Story of My Experiments with Truth is an autobiography by Mahatma Gandhi. He candidly recounts his life, mistakes, spiritual searching and the development of nonviolence and satyagraha. A foundational book for readers interested in Gandhi, ethics, self-discipline and India's freedom movement.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/12137237-L.jpg"
   },
   {
     "id": 45,
     "title": "India After Gandhi",
     "author": "Ramachandra Guha",
     "book_type": "Non-Fiction History Book",
-    "description": "India After Gandhi is a non-fiction history book by Indian historian Ramachandra Guha. It chronicles independent India's history as the world's largest democracy, covering Partition, language, caste, Kashmir and economic change. Detailed and balanced, it suits readers who want to understand modern Indian politics and society."
+    "description": "India After Gandhi is a non-fiction history book by Indian historian Ramachandra Guha. It chronicles independent India's history as the world's largest democracy, covering Partition, language, caste, Kashmir and economic change. Detailed and balanced, it suits readers who want to understand modern Indian politics and society.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/6821235-L.jpg"
   },
   {
     "id": 46,
     "title": "The Palace of Illusions",
     "author": "Chitra Banerjee Divakaruni",
     "book_type": "Mythological Fiction Novel",
-    "description": "The Palace of Illusions is a mythological fiction novel by Indian-American author Chitra Banerjee Divakaruni. It retells the Mahabharata from the perspective of Draupadi, the fiery princess married to the five Pandavas. A fresh, feminist take on Indian epic and mythology for readers who love retellings."
+    "description": "The Palace of Illusions is a mythological fiction novel by Indian-American author Chitra Banerjee Divakaruni. It retells the Mahabharata from the perspective of Draupadi, the fiery princess married to the five Pandavas. A fresh, feminist take on Indian epic and mythology for readers who love retellings.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/6297604-L.jpg"
   },
   {
     "id": 47,
     "title": "The Immortals of Meluha",
     "author": "Amish Tripathi",
     "book_type": "Mythological Fantasy Novel",
-    "description": "The Immortals of Meluha is a mythological fantasy novel by Indian author Amish Tripathi and the first book of the Shiva Trilogy. It reimagines Lord Shiva as a Tibetan tribal chief who arrives in the ancient land of Meluha and becomes its prophesied savior. Fast-paced and adventurous, it is perfect for fans of Indian mythology and fantasy."
+    "description": "The Immortals of Meluha is a mythological fantasy novel by Indian author Amish Tripathi and the first book of the Shiva Trilogy. It reimagines Lord Shiva as a Tibetan tribal chief who arrives in the ancient land of Meluha and becomes its prophesied savior. Fast-paced and adventurous, it is perfect for fans of Indian mythology and fantasy.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/9957972-L.jpg"
   },
   {
     "id": 48,
     "title": "Chanakya's Chant",
     "author": "Ashwin Sanghi",
     "book_type": "Historical Thriller Novel",
-    "description": "Chanakya's Chant is a historical thriller novel by Indian writer Ashwin Sanghi. It alternates between the ancient strategist Chanakya's rise of Chandragupta Maurya and a modern political mastermind shaping an Indian prime minister. Full of strategy, power and intrigue, it appeals to readers who like political thrillers and Indian history."
+    "description": "Chanakya's Chant is a historical thriller novel by Indian writer Ashwin Sanghi. It alternates between the ancient strategist Chanakya's rise of Chandragupta Maurya and a modern political mastermind shaping an Indian prime minister. Full of strategy, power and intrigue, it appeals to readers who like political thrillers and Indian history.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/15272921-L.jpg"
   },
   {
     "id": 49,
     "title": "Five Point Someone",
     "author": "Chetan Bhagat",
     "book_type": "Campus Fiction Novel",
-    "description": "Five Point Someone is a campus fiction novel by Indian author Chetan Bhagat. Three friends at the prestigious IIT struggle with grades, rigid teaching and pressure to succeed. Funny, light and relatable, it suits young readers and anyone who enjoys college stories and humor about the Indian education system."
+    "description": "Five Point Someone is a campus fiction novel by Indian author Chetan Bhagat. Three friends at the prestigious IIT struggle with grades, rigid teaching and pressure to succeed. Funny, light and relatable, it suits young readers and anyone who enjoys college stories and humor about the Indian education system.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/7122736-L.jpg"
   },
   {
     "id": 50,
     "title": "The Inheritance of Loss",
     "author": "Kiran Desai",
     "book_type": "Literary Fiction Novel",
-    "description": "The Inheritance of Loss is a Booker Prize-winning literary fiction novel by Indian author Kiran Desai. It interweaves the lives of a retired judge's granddaughter in Kalimpong and a cook's son working illegally in New York. A moving exploration of migration, identity, colonial legacy and unrest for readers of global literary fiction."
+    "description": "The Inheritance of Loss is a Booker Prize-winning literary fiction novel by Indian author Kiran Desai. It interweaves the lives of a retired judge's granddaughter in Kalimpong and a cook's son working illegally in New York. A moving exploration of migration, identity, colonial legacy and unrest for readers of global literary fiction.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/8011940-L.jpg"
   },
   {
     "id": 51,
     "title": "Sacred Games",
     "author": "Vikram Chandra",
     "book_type": "Crime Thriller Novel",
-    "description": "Sacred Games is a sprawling crime thriller novel by Indian writer Vikram Chandra. Mumbai police inspector Sartaj Singh races to stop a disaster while uncovering the story of gangster Ganesh Gaitonde. A gripping, epic portrait of the city's underworld, police and politics, ideal for fans of long, immersive crime fiction."
+    "description": "Sacred Games is a sprawling crime thriller novel by Indian writer Vikram Chandra. Mumbai police inspector Sartaj Singh races to stop a disaster while uncovering the story of gangster Ganesh Gaitonde. A gripping, epic portrait of the city's underworld, police and politics, ideal for fans of long, immersive crime fiction.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/5334138-L.jpg"
   },
   {
     "id": 52,
     "title": "The Ministry of Utmost Happiness",
     "author": "Arundhati Roy",
     "book_type": "Literary Fiction Novel",
-    "description": "The Ministry of Utmost Happiness is a literary fiction novel by Arundhati Roy. It follows Anjum, a transgender woman in Delhi, and a cast of outsiders linked by love, conflict in Kashmir and political upheaval. Rich and ambitious, it suits readers who like socially engaged, multi-voiced storytelling."
+    "description": "The Ministry of Utmost Happiness is a literary fiction novel by Arundhati Roy. It follows Anjum, a transgender woman in Delhi, and a cast of outsiders linked by love, conflict in Kashmir and political upheaval. Rich and ambitious, it suits readers who like socially engaged, multi-voiced storytelling.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/14385277-L.jpg"
   },
   {
     "id": 53,
     "title": "Pather Panchali",
     "author": "Bibhutibhushan Bandyopadhyay",
     "book_type": "Classic Bengali Novel",
-    "description": "Pather Panchali is a classic Bengali novel by Indian writer Bibhutibhushan Bandyopadhyay. It tells the story of Apu and his sister Durga growing up in poverty in rural Bengal, filled with wonder and hardship. The basis for Satyajit Ray's famous film, it is perfect for readers who love coming-of-age stories and nature writing."
+    "description": "Pather Panchali is a classic Bengali novel by Indian writer Bibhutibhushan Bandyopadhyay. It tells the story of Apu and his sister Durga growing up in poverty in rural Bengal, filled with wonder and hardship. The basis for Satyajit Ray's famous film, it is perfect for readers who love coming-of-age stories and nature writing.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/11692960-L.jpg"
   },
   {
     "id": 54,
     "title": "Devdas",
     "author": "Sarat Chandra Chattopadhyay",
     "book_type": "Classic Bengali Romance Novella",
-    "description": "Devdas is a classic Bengali romance novella by Indian writer Sarat Chandra Chattopadhyay. Devdas loses his childhood love Paro to social pressure and spirals into alcohol and despair. A timeless tragic love story that has inspired many films, it appeals to readers of melancholic classic romance."
+    "description": "Devdas is a classic Bengali romance novella by Indian writer Sarat Chandra Chattopadhyay. Devdas loses his childhood love Paro to social pressure and spirals into alcohol and despair. A timeless tragic love story that has inspired many films, it appeals to readers of melancholic classic romance.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/111014-L.jpg"
   },
   {
     "id": 55,
     "title": "The Argumentative Indian",
     "author": "Amartya Sen",
     "book_type": "Non-Fiction Essay Collection",
-    "description": "The Argumentative Indian is a non-fiction essay collection by Nobel laureate economist Amartya Sen. It explores India's long tradition of debate, pluralism, identity, religion and democracy. Insightful and scholarly yet readable, it is ideal for readers curious about Indian culture, history and political thought."
+    "description": "The Argumentative Indian is a non-fiction essay collection by Nobel laureate economist Amartya Sen. It explores India's long tradition of debate, pluralism, identity, religion and democracy. Insightful and scholarly yet readable, it is ideal for readers curious about Indian culture, history and political thought.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/182016-L.jpg"
   },
   {
     "id": 56,
     "title": "Panchatantra",
     "author": "Vishnu Sharma",
     "book_type": "Ancient Fables Collection",
-    "description": "The Panchatantra is an ancient collection of animal fables attributed to Indian scholar Vishnu Sharma. Written to teach princes about wisdom, friendship, politics and cunning, its stories feature clever jackals, foolish crows and wise tortoises. Great for children and for readers of folk tales and moral stories."
+    "description": "The Panchatantra is an ancient collection of animal fables attributed to Indian scholar Vishnu Sharma. Written to teach princes about wisdom, friendship, politics and cunning, its stories feature clever jackals, foolish crows and wise tortoises. Great for children and for readers of folk tales and moral stories.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/5702326-L.jpg"
   },
   {
     "id": 57,
     "title": "The Blue Umbrella",
     "author": "Ruskin Bond",
     "book_type": "Children's Fiction Novella",
-    "description": "The Blue Umbrella is a children's novella by Indian-British author Ruskin Bond. In a Himalayan village, a little girl named Binya trades her leopard-claw pendant for a beautiful blue umbrella, which stirs envy in a shopkeeper. A gentle story of kindness and village life for young readers and families."
+    "description": "The Blue Umbrella is a children's novella by Indian-British author Ruskin Bond. In a Himalayan village, a little girl named Binya trades her leopard-claw pendant for a beautiful blue umbrella, which stirs envy in a shopkeeper. A gentle story of kindness and village life for young readers and families.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/10835898-L.jpg"
   },
   {
     "id": 58,
     "title": "Ponniyin Selvan",
     "author": "Kalki Krishnamurthy",
     "book_type": "Historical Fiction Novel",
-    "description": "Ponniyin Selvan is a Tamil historical fiction epic by Indian author Kalki Krishnamurthy. Set in the Chola empire, it follows court intrigue, spies, warriors and the succession struggle around Prince Arulmozhi Varman. An adventurous, romantic saga for readers who love ancient Indian history and political drama."
+    "description": "Ponniyin Selvan is a Tamil historical fiction epic by Indian author Kalki Krishnamurthy. Set in the Chola empire, it follows court intrigue, spies, warriors and the succession struggle around Prince Arulmozhi Varman. An adventurous, romantic saga for readers who love ancient Indian history and political drama.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/6690539-L.jpg"
   },
   {
     "id": 59,
     "title": "Maximum City: Bombay Lost and Found",
     "author": "Suketu Mehta",
     "book_type": "Non-Fiction Narrative Journalism",
-    "description": "Maximum City is a non-fiction narrative journalism book by Indian-American writer Suketu Mehta. It explores Mumbai through its gangsters, Bollywood stars, police, dancers and ordinary residents. Vivid and immersive, it is perfect for readers who love city portraits and true stories about urban India."
+    "description": "Maximum City is a non-fiction narrative journalism book by Indian-American writer Suketu Mehta. It explores Mumbai through its gangsters, Bollywood stars, police, dancers and ordinary residents. Vivid and immersive, it is perfect for readers who love city portraits and true stories about urban India.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/10219800-L.jpg"
   },
   {
     "id": 60,
     "title": "Raag Darbari",
     "author": "Shrilal Shukla",
     "book_type": "Hindi Satirical Novel",
-    "description": "Raag Darbari is a classic Hindi satirical novel by Indian writer Shrilal Shukla. Set in the fictional village of Shivpalganj, it mocks corruption, politics and decay in post-independence rural institutions. Sharp and funny, it suits readers of Indian satire and political humor."
+    "description": "Raag Darbari is a classic Hindi satirical novel by Indian writer Shrilal Shukla. Set in the fictional village of Shivpalganj, it mocks corruption, politics and decay in post-independence rural institutions. Sharp and funny, it suits readers of Indian satire and political humor.",
+    "imageUrl": "https://covers.openlibrary.org/b/id/14854080-L.jpg"
+  },
+  {
+    "id": 61,
+    "title": "Foundation",
+    "author": "Isaac Asimov",
+    "book_type": "Science Fiction Novel",
+    "description": "Foundation is a science fiction novel by Isaac Asimov. A mathematician predicts the fall of a galactic empire and plans to shorten the dark age that follows. For readers who love big ideas, politics and future history.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0553803719-L.jpg?default=false"
+  },
+  {
+    "id": 62,
+    "title": "I, Robot",
+    "author": "Isaac Asimov",
+    "book_type": "Science Fiction Novel",
+    "description": "I, Robot is a science fiction novel by Isaac Asimov. Linked stories explore robots bound by three laws and the puzzles those laws create. For readers curious about artificial intelligence and ethics.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0553803700-L.jpg?default=false"
+  },
+  {
+    "id": 63,
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "book_type": "Science Fiction Novel",
+    "description": "Fahrenheit 451 is a science fiction novel by Ray Bradbury. A fireman whose job is burning books begins to question his censored society. For readers of dystopias about knowledge and freedom.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0307347974-L.jpg?default=false"
+  },
+  {
+    "id": 64,
+    "title": "Brave New World",
+    "author": "Aldous Huxley",
+    "book_type": "Science Fiction Novel",
+    "description": "Brave New World is a science fiction novel by Aldous Huxley. An engineered society keeps citizens content through conditioning and drugs until an outsider challenges it. For readers interested in technology, control and happiness.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0060929871-L.jpg?default=false"
+  },
+  {
+    "id": 65,
+    "title": "Ender's Game",
+    "author": "Orson Scott Card",
+    "book_type": "Science Fiction Novel",
+    "description": "Ender's Game is a science fiction novel by Orson Scott Card. A gifted boy is trained through war games to fight an alien enemy. For fans of military strategy and coming-of-age stories.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0812550706-L.jpg?default=false"
+  },
+  {
+    "id": 66,
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "author": "Douglas Adams",
+    "book_type": "Science Fiction Novel",
+    "description": "The Hitchhiker's Guide to the Galaxy is a science fiction novel by Douglas Adams. After Earth is demolished, Arthur Dent hitchhikes across space in absurd adventures. For readers who want comic, satirical science fiction.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0345391802-L.jpg?default=false"
+  },
+  {
+    "id": 67,
+    "title": "Hyperion",
+    "author": "Dan Simmons",
+    "book_type": "Science Fiction Novel",
+    "description": "Hyperion is a science fiction novel by Dan Simmons. Pilgrims travelling to meet a deadly creature each tell their story. For readers of layered, literary space opera.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0553283685-L.jpg?default=false"
+  },
+  {
+    "id": 68,
+    "title": "Snow Crash",
+    "author": "Neal Stephenson",
+    "book_type": "Science Fiction Novel",
+    "description": "Snow Crash is a science fiction novel by Neal Stephenson. A hacker and pizza courier investigates a virus that strikes both minds and virtual reality. For fans of cyberpunk and the metaverse.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0553380958-L.jpg?default=false"
+  },
+  {
+    "id": 69,
+    "title": "The Three-Body Problem",
+    "author": "Liu Cixin",
+    "book_type": "Science Fiction Novel",
+    "description": "The Three-Body Problem is a science fiction novel by Liu Cixin. A secret signal from China's Cultural Revolution era brings contact with an alien civilization. For readers of hard science and cosmic mystery.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0765377063-L.jpg?default=false"
+  },
+  {
+    "id": 70,
+    "title": "Project Hail Mary",
+    "author": "Andy Weir",
+    "book_type": "Science Fiction Novel",
+    "description": "Project Hail Mary is a science fiction novel by Andy Weir. A lone astronaut with memory loss must save Earth from a dying Sun. For readers who love science puzzles, humor and friendship.",
+    "imageUrl": null
+  },
+  {
+    "id": 71,
+    "title": "Never Let Me Go",
+    "author": "Kazuo Ishiguro",
+    "book_type": "Science Fiction Novel",
+    "description": "Never Let Me Go is a science fiction novel by Kazuo Ishiguro. Students at a secluded school slowly learn the grim purpose of their lives. For readers of quiet, emotional speculative fiction.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/1400078776-L.jpg?default=false"
+  },
+  {
+    "id": 72,
+    "title": "The War of the Worlds",
+    "author": "H.G. Wells",
+    "book_type": "Science Fiction Novel",
+    "description": "The War of the Worlds is a science fiction novel by H.G. Wells. Martians invade England with overwhelming machines. For readers of classic alien invasion stories.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0375759239-L.jpg?default=false"
+  },
+  {
+    "id": 73,
+    "title": "The Time Machine",
+    "author": "H.G. Wells",
+    "book_type": "Science Fiction Novel",
+    "description": "The Time Machine is a science fiction novel by H.G. Wells. An inventor travels to a far future divided into two human species. For readers of classic time travel and social critique.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0451528557-L.jpg?default=false"
+  },
+  {
+    "id": 74,
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "book_type": "Science Fiction Novel",
+    "description": "Frankenstein is a science fiction novel by Mary Shelley. A young scientist creates a living being and abandons it, with tragic results. For readers of gothic fiction and scientific ethics.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0141439475-L.jpg?default=false"
+  },
+  {
+    "id": 75,
+    "title": "The Dispossessed",
+    "author": "Ursula K. Le Guin",
+    "book_type": "Science Fiction Novel",
+    "description": "The Dispossessed is a science fiction novel by Ursula K. Le Guin. A physicist travels between an anarchist moon and a capitalist world. For readers interested in political ideas and utopias.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0061054887-L.jpg?default=false"
+  },
+  {
+    "id": 76,
+    "title": "Kindred",
+    "author": "Octavia E. Butler",
+    "book_type": "Science Fiction Novel",
+    "description": "Kindred is a science fiction novel by Octavia E. Butler. A Black woman is pulled back in time to a slave plantation. For readers of time travel that confronts race and history.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0807083690-L.jpg?default=false"
+  },
+  {
+    "id": 78,
+    "title": "Parable of the Sower",
+    "author": "Octavia E. Butler",
+    "book_type": "Science Fiction Novel",
+    "description": "Parable of the Sower is a science fiction novel by Octavia E. Butler. A young woman founds a new belief while fleeing a collapsing America. For readers of climate dystopia and resilience.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0446675504-L.jpg?default=false"
+  },
+  {
+    "id": 79,
+    "title": "Station Eleven",
+    "author": "Emily St. John Mandel",
+    "book_type": "Science Fiction Novel",
+    "description": "Station Eleven is a science fiction novel by Emily St. John Mandel. A travelling theatre troupe keeps art alive after a pandemic. For readers of reflective post-apocalyptic fiction.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0385353308-L.jpg?default=false"
+  },
+  {
+    "id": 80,
+    "title": "The Road",
+    "author": "Cormac McCarthy",
+    "book_type": "Science Fiction Novel",
+    "description": "The Road is a science fiction novel by Cormac McCarthy. A father and son cross a burnt, dangerous America. For readers of bleak, moving survival stories.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0307265439-L.jpg?default=false"
+  },
+  {
+    "id": 81,
+    "title": "The Fellowship of the Ring",
+    "author": "J.R.R. Tolkien",
+    "book_type": "Fantasy Novel",
+    "description": "The Fellowship of the Ring is a fantasy novel by J.R.R. Tolkien. Frodo sets out with companions to destroy a ring of terrible power. For fans of epic quests and world-building.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0618346252-L.jpg?default=false"
+  },
+  {
+    "id": 82,
+    "title": "A Wizard of Earthsea",
+    "author": "Ursula K. Le Guin",
+    "book_type": "Fantasy Novel",
+    "description": "A Wizard of Earthsea is a fantasy novel by Ursula K. Le Guin. A proud young wizard unleashes a shadow and must face it. For readers of coming-of-age magic.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0553383043-L.jpg?default=false"
+  },
+  {
+    "id": 83,
+    "title": "The Lion, the Witch and the Wardrobe",
+    "author": "C.S. Lewis",
+    "book_type": "Fantasy Novel",
+    "description": "The Lion, the Witch and the Wardrobe is a fantasy novel by C.S. Lewis. Four children enter Narnia through a wardrobe and help end an endless winter. For young readers who love magical worlds.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0060764899-L.jpg?default=false"
+  },
+  {
+    "id": 84,
+    "title": "Mistborn: The Final Empire",
+    "author": "Brandon Sanderson",
+    "book_type": "Fantasy Novel",
+    "description": "Mistborn: The Final Empire is a fantasy novel by Brandon Sanderson. A street thief with rare powers joins a plot to overthrow an immortal ruler. For fans of heists and magic systems.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/076531178X-L.jpg?default=false"
+  },
+  {
+    "id": 85,
+    "title": "The Way of Kings",
+    "author": "Brandon Sanderson",
+    "book_type": "Fantasy Novel",
+    "description": "The Way of Kings is a fantasy novel by Brandon Sanderson. Soldiers and scholars face war and ancient secrets on a storm-swept world. For readers of vast epic fantasy.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0765326353-L.jpg?default=false"
+  },
+  {
+    "id": 86,
+    "title": "American Gods",
+    "author": "Neil Gaiman",
+    "book_type": "Fantasy Novel",
+    "description": "American Gods is a fantasy novel by Neil Gaiman. An ex-convict is drawn into a war between old gods and new ones. For readers of mythology in a modern setting.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0747263744-L.jpg?default=false"
+  },
+  {
+    "id": 87,
+    "title": "Good Omens",
+    "author": "Terry Pratchett and Neil Gaiman",
+    "book_type": "Fantasy Novel",
+    "description": "Good Omens is a fantasy novel by Terry Pratchett and Neil Gaiman. An angel and a demon team up to stop the apocalypse. For fans of witty, comic fantasy.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0060853980-L.jpg?default=false"
+  },
+  {
+    "id": 88,
+    "title": "The Colour of Magic",
+    "author": "Terry Pratchett",
+    "book_type": "Fantasy Novel",
+    "description": "The Colour of Magic is a fantasy novel by Terry Pratchett. A hopeless wizard guides a naive tourist across the Discworld. For readers who enjoy parody and humor.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0060855924-L.jpg?default=false"
+  },
+  {
+    "id": 89,
+    "title": "The Last Wish",
+    "author": "Andrzej Sapkowski",
+    "book_type": "Fantasy Novel",
+    "description": "The Last Wish is a fantasy novel by Andrzej Sapkowski. A monster hunter faces dilemmas drawn from twisted fairy tales. For fans of dark fantasy and the Witcher.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0575077832-L.jpg?default=false"
+  },
+  {
+    "id": 90,
+    "title": "The Eye of the World",
+    "author": "Robert Jordan",
+    "book_type": "Fantasy Novel",
+    "description": "The Eye of the World is a fantasy novel by Robert Jordan. Village youths flee dark forces as one may be a prophesied hero. For readers of long epic series.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0812511816-L.jpg?default=false"
+  },
+  {
+    "id": 91,
+    "title": "His Dark Materials: Northern Lights",
+    "author": "Philip Pullman",
+    "book_type": "Fantasy Novel",
+    "description": "His Dark Materials: Northern Lights is a fantasy novel by Philip Pullman. A girl with a daemon companion journeys north to rescue missing children. For readers of adventurous, philosophical fantasy.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0679879242-L.jpg?default=false"
+  },
+  {
+    "id": 92,
+    "title": "The Night Circus",
+    "author": "Erin Morgenstern",
+    "book_type": "Fantasy Novel",
+    "description": "The Night Circus is a fantasy novel by Erin Morgenstern. Two young magicians duel inside a mysterious circus and fall in love. For readers of atmospheric, romantic fantasy.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0385534639-L.jpg?default=false"
+  },
+  {
+    "id": 94,
+    "title": "The Song of Achilles",
+    "author": "Madeline Miller",
+    "book_type": "Fantasy Novel",
+    "description": "The Song of Achilles is a fantasy novel by Madeline Miller. Patroclus tells of his love for Achilles on the road to Troy. For readers of tragic mythological romance.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/1408816032-L.jpg?default=false"
+  },
+  {
+    "id": 96,
+    "title": "The Fifth Season",
+    "author": "N.K. Jemisin",
+    "book_type": "Fantasy Novel",
+    "description": "The Fifth Season is a fantasy novel by N.K. Jemisin. On a quake-ridden continent, a woman searches for her daughter as the world ends. For readers of inventive, powerful fantasy.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0316229296-L.jpg?default=false"
+  },
+  {
+    "id": 97,
+    "title": "Jonathan Strange and Mr Norrell",
+    "author": "Susanna Clarke",
+    "book_type": "Fantasy Novel",
+    "description": "Jonathan Strange and Mr Norrell is a fantasy novel by Susanna Clarke. Two rival magicians revive English magic during the Napoleonic Wars. For readers of historical fantasy.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0765356155-L.jpg?default=false"
+  },
+  {
+    "id": 98,
+    "title": "The Princess Bride",
+    "author": "William Goldman",
+    "book_type": "Fantasy Novel",
+    "description": "The Princess Bride is a fantasy novel by William Goldman. A farm boy fights pirates, giants and a prince to win back his love. For fans of swashbuckling humor and romance.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0345418263-L.jpg?default=false"
+  },
+  {
+    "id": 99,
+    "title": "Stardust",
+    "author": "Neil Gaiman",
+    "book_type": "Fantasy Novel",
+    "description": "Stardust is a fantasy novel by Neil Gaiman. A young man crosses into a magical land to fetch a fallen star. For readers of modern fairy tales.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0061142026-L.jpg?default=false"
+  },
+  {
+    "id": 100,
+    "title": "Six of Crows",
+    "author": "Leigh Bardugo",
+    "book_type": "Fantasy Novel",
+    "description": "Six of Crows is a fantasy novel by Leigh Bardugo. A crew of outcasts attempts an impossible heist. For fans of found family and clever schemes.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/1627792120-L.jpg?default=false"
+  },
+  {
+    "id": 101,
+    "title": "And Then There Were None",
+    "author": "Agatha Christie",
+    "book_type": "Mystery and Thriller Novel",
+    "description": "And Then There Were None is a mystery and thriller novel by Agatha Christie. Ten strangers on an island are killed one by one. For fans of suspenseful whodunits.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0312330871-L.jpg?default=false"
+  },
+  {
+    "id": 102,
+    "title": "The Murder of Roger Ackroyd",
+    "author": "Agatha Christie",
+    "book_type": "Mystery and Thriller Novel",
+    "description": "The Murder of Roger Ackroyd is a mystery and thriller novel by Agatha Christie. Hercule Poirot probes a village killing with a famous twist. For puzzle lovers.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/1579126278-L.jpg?default=false"
+  },
+  {
+    "id": 103,
+    "title": "The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "book_type": "Mystery and Thriller Novel",
+    "description": "The Hound of the Baskervilles is a mystery and thriller novel by Arthur Conan Doyle. Sherlock Holmes investigates a legendary hound on the moor. For readers of classic detective fiction.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0451528018-L.jpg?default=false"
+  },
+  {
+    "id": 104,
+    "title": "A Study in Scarlet",
+    "author": "Arthur Conan Doyle",
+    "book_type": "Mystery and Thriller Novel",
+    "description": "A Study in Scarlet is a mystery and thriller novel by Arthur Conan Doyle. Holmes and Watson meet and solve their first murder. For newcomers to detective classics.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/1420925539-L.jpg?default=false"
+  },
+  {
+    "id": 105,
+    "title": "The Big Sleep",
+    "author": "Raymond Chandler",
+    "book_type": "Mystery and Thriller Novel",
+    "description": "The Big Sleep is a mystery and thriller novel by Raymond Chandler. Private eye Philip Marlowe untangles blackmail and murder in Los Angeles. For fans of hardboiled noir.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0394758285-L.jpg?default=false"
+  },
+  {
+    "id": 106,
+    "title": "The Maltese Falcon",
+    "author": "Dashiell Hammett",
+    "book_type": "Mystery and Thriller Novel",
+    "description": "The Maltese Falcon is a mystery and thriller novel by Dashiell Hammett. Detective Sam Spade chases a priceless statuette among liars. For noir readers.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0752865331-L.jpg?default=false"
+  },
+  {
+    "id": 107,
+    "title": "Rebecca",
+    "author": "Daphne du Maurier",
+    "book_type": "Mystery and Thriller Novel",
+    "description": "Rebecca is a mystery and thriller novel by Daphne du Maurier. A young bride is haunted by the memory of her husband's first wife. For readers of gothic suspense.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/1844080382-L.jpg?default=false"
+  },
+  {
+    "id": 108,
+    "title": "The Da Vinci Code",
+    "author": "Dan Brown",
+    "book_type": "Mystery and Thriller Novel",
+    "description": "The Da Vinci Code is a mystery and thriller novel by Dan Brown. A symbologist follows clues in art to a religious secret. For fans of fast conspiracy thrillers.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0307277674-L.jpg?default=false"
+  },
+  {
+    "id": 109,
+    "title": "The Silence of the Lambs",
+    "author": "Thomas Harris",
+    "book_type": "Mystery and Thriller Novel",
+    "description": "The Silence of the Lambs is a mystery and thriller novel by Thomas Harris. An FBI trainee seeks help from a brilliant killer to catch another. For readers of psychological crime.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0099446782-L.jpg?default=false"
+  },
+  {
+    "id": 111,
+    "title": "The Girl on the Train",
+    "author": "Paula Hawkins",
+    "book_type": "Mystery and Thriller Novel",
+    "description": "The Girl on the Train is a mystery and thriller novel by Paula Hawkins. A troubled commuter becomes involved in a disappearance. For fans of unreliable narrators.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/1594633665-L.jpg?default=false"
+  },
+  {
+    "id": 112,
+    "title": "In the Woods",
+    "author": "Tana French",
+    "book_type": "Mystery and Thriller Novel",
+    "description": "In the Woods is a mystery and thriller novel by Tana French. A detective investigates a child's murder near the site of his own childhood trauma. For literary mystery readers.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0670038601-L.jpg?default=false"
+  },
+  {
+    "id": 113,
+    "title": "Big Little Lies",
+    "author": "Liane Moriarty",
+    "book_type": "Mystery and Thriller Novel",
+    "description": "Big Little Lies is a mystery and thriller novel by Liane Moriarty. School-gate rivalries among three women lead to a death. For readers of domestic drama with suspense.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0399167064-L.jpg?default=false"
+  },
+  {
+    "id": 114,
+    "title": "The Devotion of Suspect X",
+    "author": "Keigo Higashino",
+    "book_type": "Mystery and Thriller Novel",
+    "description": "The Devotion of Suspect X is a mystery and thriller novel by Keigo Higashino. A mathematician builds an alibi for his neighbor while a physicist unpicks it. For lovers of logical mysteries.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0312375069-L.jpg?default=false"
+  },
+  {
+    "id": 115,
+    "title": "The Name of the Rose",
+    "author": "Umberto Eco",
+    "book_type": "Mystery and Thriller Novel",
+    "description": "The Name of the Rose is a mystery and thriller novel by Umberto Eco. A friar investigates deaths in a medieval monastery. For readers of historical, intellectual mysteries.",
+    "imageUrl": "https://covers.openlibrary.org/b/isbn/0156001314-L.jpg?default=false"
   }
 ]

@@ -15,6 +15,6 @@ public class BookMatch {
     private String author;
     private String bookType;
     private String description;
-
+    private String imageUrl;
     private double similarity;
 }
